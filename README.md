@@ -9,6 +9,7 @@
       
 ## Current Projects     
 - 🤖 **[Sarvis  Extension](https://github.com/sarvis-official/sarvis-extension)** - AI Coding Assistant for VS Code, Powered By Sarvam
+- 📔 **[Sarvam-Ai-Cookbook](https://github.com/sarvamai/sarvam-ai-cookbook)** - AI-powered multilingual coding assistant that converts voice or text prompts into executable code using Flask and Sarvam AI.
 - 🦞 **[OpenClaw](https://github.com/openclaw/openclaw)** - The AI that actually does things
 - 🎙️ **[Voice Coding Assistant](https://github.com/AkashKobal/voice_coding_assistant)** - AI assistant that converts voice or text into production-ready code
 - 🧠 **[ContextMemory](https://github.com/AkashKobal/contextmemory)** - Persistent AI coding context memory that tracks your intent, architecture, and decisions for AI assistants
